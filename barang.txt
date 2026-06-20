@@ -1,0 +1,5 @@
+Laptop Gaming;7500000.0;5
+Mouse Wireless;150000.0;25
+Keyboard Mechanical;450000.0;10
+Monitor 24 Inch;1800000.0;8
+Kabel HDMI;35000.0;50
